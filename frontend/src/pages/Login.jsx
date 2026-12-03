@@ -70,7 +70,7 @@ export default function Login() {
       <div className="login-container">
         <div className="login-header">
           <div className="logo">🔧</div>
-          <h1>Welcome Back</h1>
+          <h1>login kr sale</h1>
           <p>Login to find your next opportunity</p>
         </div>
 
